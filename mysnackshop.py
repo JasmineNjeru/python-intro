@@ -44,5 +44,4 @@ print("before", snack_a, "and", snack_b)
 temp = snack_a
 snack_a = snack_b
 snack_b = temp
-
 print("after", snack_a, "and", snack_b)
