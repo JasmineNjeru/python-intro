@@ -8,7 +8,7 @@ print("First: ", classmates[0], "Last: ", classmates[-1])
 print("First three: ", classmates[:3])
 
 # step three, changing the list
-def remove_students(names, name:)
+def remove_student(name, names:)
 
 if name in names:
     names.remove(name)
@@ -39,7 +39,7 @@ roll_number = [1, 2, 3, 4, 5]
 directory = dict(zip(roll_number, classmates))
 print("\nDirectory: ", directory)
 
-def find_by_roll(book, roll)
+def find_by_roll(book, roll):
     return book.get(roll, "no student with that roll number")
 
 roll = int(input("roll number to look up? "))
