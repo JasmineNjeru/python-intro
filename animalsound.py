@@ -45,7 +45,7 @@ class Lion(animal):
     def _init_(self, name, habitat, pride):
 
         # Lion's consructor
-        super()_init_(name, habitat)
+        super()._init_(name, habitat)
         self.pride = pride
 
         def speak(self):
@@ -68,6 +68,6 @@ class Lion(animal):
                             run_show([])
                             print("Is Animal Abstract? ", inspect.isabstract(animal))
                             print("Bruno is an aminal: ", isinstance(show[0], animal), "| a Parrot: ", isinstance(show[0], Parrot))
-print("Look up order for Lion: ", [c._name_ for c in Lion._ mro_])
+print("Look up order for Lion: ",[c._name_ for c in Lion._ mro_])
 
 
