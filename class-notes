@@ -1,0 +1,15 @@
+FILE HANDLING
+topics = a. readlines()
+reads the entire content
+b. = readlines()
+reads the entire file and returns it as a python list
+c = write() with "w" mode
+puts text into a file
+d. = apendinf to a file "a" mode
+opens a file and moves python's position
+e. = read (n)
+  reads a set number of characters
+f. =  looping through a file - for line in file
+reads one line at a time
+g. = filter lines- starts with() inside a loop
+
